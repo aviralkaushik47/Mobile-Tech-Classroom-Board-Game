@@ -132,4 +132,4 @@ The original group project included requirements analysis, use cases, class and 
 - Expand integration tests for full-turn and end-game scenarios.
 - Improve accessibility and introduce configurable game scenarios.
 
-**Project context:** Collaborative university group project. This repository presents the team's implementation; it does not imply sole authorship. Individual contributions can be documented separately where verified. Publish only with permission from the team and university, and include only authorised assets.
+**Project context:** Collaborative university group project. This repository presents the team's implementation; it does not imply sole authorship. 
